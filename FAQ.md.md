@@ -41,7 +41,3 @@ Use `async with client.track_server(ctx) as tracker:` and register callbacks (`p
 - `client.cache_stats()`
 - `await client.invalidate(ctx, endpoint=None)`
 - `client.request_replay(limit=...)`
-
-## How do I publish this wiki?
-
-Use `scripts/publish_wiki.ps1` (PowerShell) or `scripts/publish_wiki.sh` (bash) to sync `docs/wiki/` into the GitHub wiki repo.
