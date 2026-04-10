@@ -1,4 +1,4 @@
-- [Home](./Home.md)
+- [Home](https://github.com/Fortune1243/erlc-api/docs/wiki/Home.md)
 - [Getting Started](./Getting-Started.md)
 - [Quickstart (discord.py)](./Quickstart-Discord.py.md)
 - [Quickstart (Web Backend)](./Quickstart-Web-Backend.md)
