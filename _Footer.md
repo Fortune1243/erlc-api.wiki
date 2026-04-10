@@ -1,0 +1,1 @@
+Please note that the Wiki may be outdated. For the latest information, refer to the code or `docs/wiki/*`, otherwise you may contact me directly on Discord at `avi1243`.
